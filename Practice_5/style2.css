@@ -1,0 +1,58 @@
+header, main, footer{
+    width: 90%;
+    border-radius: 8px;
+}
+header, footer{
+    height: 80px;
+}
+header{
+    background-color: aqua;
+}
+footer{
+    background-color: deepskyblue;
+}
+*{
+    box-sizing: border-box;
+}
+main{
+    min-height: 300px;
+    display: flex;
+}
+.content {
+    background-color: darkseagreen;
+    display: flex;
+    flex-wrap: wrap;
+    width: 80%;
+    border-radius: 8px;
+}
+.content div{
+    height: 85px;
+    width: 100px;
+    margin: 10px;
+    background-color: darkolivegreen;
+    border-radius: 5px;
+}
+aside{
+    background-color: crimson;
+    width: 20%;
+    min-height: 300px;
+    border-radius: 8px;
+    margin: 5px;
+    margin-right: 0;
+}
+.content, header, footer{
+    margin: 5px;
+}
+@media screen and (max-width: 700px) {
+    main, .content{
+        width: 100%;
+        flex-wrap: wrap;
+    }
+    header, footer{
+        width: 100%;
+    }
+    aside{
+        width: 100%;
+        min-height: 200px;
+    }
+}

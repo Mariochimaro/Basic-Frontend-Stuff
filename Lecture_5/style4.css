@@ -1,0 +1,19 @@
+.t-1{
+    text-align: center;
+    border-collapse: collapse;
+}
+.t-1 .head{
+    border-bottom: solid;
+    font-size: 2em;
+}
+.t-2{
+    padding: 20px;
+    border-spacing: 20px;
+}
+.t-2 td{
+    padding: 10px;
+    border: solid 4px;
+}
+.t-2 p{
+    color: white;
+}

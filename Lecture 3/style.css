@@ -1,0 +1,36 @@
+body {
+    background-color: burlywood;
+    border: solid 2px green;
+}
+
+div {
+    border: solid 1px blue;
+    min-height: 100px;
+    background-color: brown;
+}
+
+.d-1{
+    background-color: cadetblue;
+}
+
+
+.d-2{
+    min-height: 500px;
+}
+
+.d-3 img{
+    width: 150px;
+}
+
+.tb-1{
+    border: solid 2px blue;
+    width: 400px;
+    height: 200px;
+    background-color:white;
+    margin: auto;
+    border-collapse: collapse;
+}
+
+.tb-1 td{
+    border: solid 2px green;
+}

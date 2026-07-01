@@ -1,0 +1,28 @@
+div{
+    border: solid 1px red;
+    width: 25%;
+    margin: 10px;
+    height: 220px;
+    background-color: aquamarine;
+    font-size: 3em;
+    text-align: center;
+    align-content: center;
+}
+
+.div-2{
+    background: greenyellow;
+    position: relative;
+    bottom: 100px;
+    left: 200px;
+}
+
+.div-3{
+    background: navy;
+    position: relative;
+    left: 300px;
+    bottom: 200px;
+}
+.div-1{
+    position:relative;
+    z-index: 1;
+}

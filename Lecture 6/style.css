@@ -1,0 +1,7 @@
+.d-1, .f-1{
+    width: 800px;
+    padding: 10px;
+    background-color: beige;
+    border: solid 3px green;
+    margin: 10px auto;
+}

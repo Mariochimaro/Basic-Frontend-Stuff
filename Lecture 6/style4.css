@@ -1,0 +1,41 @@
+.container{
+    width: 800px;
+    height: 600px;
+    border: solid 1px black;
+    margin: auto;
+    position: absolute;
+}
+
+.big{
+    width: 200px;
+    height: 200px;
+    position: absolute;
+    align-content: center;
+}
+.big-1{
+    background-color: red;
+    bottom: 1;
+    left: 0;
+}
+.big-2{
+    background-color: lightskyblue;
+    bottom: 1;
+    right: 0;
+}
+.big-3{
+    background-color: yellowgreen;
+    bottom: 0;
+    left: 0;
+}
+.big-4{
+    background-color: yellow;
+    bottom: 0;
+    right: 0;
+}
+.red, .blue, .green, .yellow{
+    background-color: orange;
+    height: 50px;
+    width: 50px;
+    position: relative;
+    margin: auto;
+}

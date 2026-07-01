@@ -1,0 +1,339 @@
+#projects{
+  position: relative;
+  background-image: url(photos/wall1.jpg);
+  background-size: cover;
+  background-position: center bottom;
+  overflow: hidden;
+}
+#myprojects{
+  color:rgb(3, 58, 34);
+  font-family: consolas;
+  font-size: 5vmax;
+  text-align: center;
+  position: relative;
+  top: 6%;
+  margin: 0;
+}
+
+.slider {
+  position: relative;
+  top: 11%;
+  left: 9%;
+  margin: auto;
+  width: 70vmin;
+  height: 70vmin;
+}
+.slide{
+  width: 70vmin;
+  height: 70vmin;
+  padding: 4vmin;
+  background-image:url(photos/s-l960.png);
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-position: center;
+  display: none;
+  grid-template-rows: 21vmin 21vmin 21vmin;
+  grid-template-columns: 21vmin 21vmin 21vmin;
+}
+.control {
+  position: absolute;
+  top: 50%;
+  height: 14vh;
+  width: 7vw;
+  background: transparent;
+  border: none;
+}
+#prev, #next {
+  background-position: center;
+  cursor: pointer;
+}
+#prev {
+  background-image: url(https://cdn-icons-png.freepik.com/512/25/25322.png);
+  left: 30%;
+  background-size: cover;
+}
+#next {
+  background-image: url(https://cdn-icons-png.freepik.com/512/25/25322.png);
+  right: 12%;
+  background-size: cover;
+  transform: rotate(180deg);
+}
+#prev:active {
+  transform: scale(0.8);
+}
+#next:active {
+  transform: rotate(180deg) scale(0.8);
+}
+
+#add-project, #delete, #addMore{
+  position: absolute;
+  font-size: larger;
+  color: azure;
+  z-index: 2;
+  background-position: center;
+  background-size: cover;
+  background-color: transparent;
+  border: none;
+}
+#add-project:hover, #delete:hover, #addMore:hover{
+  color: rgb(34, 215, 136);
+  transform: scale(0.95);
+}
+#add-project{
+  left: 18%;
+  top: 68%;
+  padding-left: 15vmin;
+  padding-top: 9vmin;
+  height: 30vmin;
+  width: 38vmin;
+  background-image: url(photos/box1.png);
+}
+#delete{
+  right: 8%;
+  top: 67%;
+  padding-left: 1.4vmin;
+  height: 32vmin;
+  width: 18vmin;
+  background-image: url(photos/trash.png);
+}
+#addMore{
+  height: 15vmin;
+  width: 25vmin;
+  right: 0;
+  top: -15%;
+  color: rebeccapurple;
+  padding-top: 4vmin;
+  padding-left: 7vmin;
+  font-size: xx-large;
+  background-image: url(https://www.kenji.co.uk/cdn/shop/products/Dorothy_Sleep_720x.png?v=1678817309);
+}
+
+/*gilakit damatebuli proeqtebi*/
+.project {
+  height: 80%;
+  width: 92%;
+  background: #fff;
+  background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9n3_mb2cKjYwMWk1pJcchsVbMUnMy-qmoCw&s);
+  background-size: cover;
+  background-position: center;
+  border-radius: 5px;
+  position: relative;
+  left: 4%;
+  top: 15%;
+  align-content: center;
+  text-align: center;
+  margin: 0;
+}
+.project img {
+  max-height: 100%;
+  max-width: 100%;
+  height: auto;
+  width: auto;
+  cursor: zoom-in;
+  transition: 0.3s ease;
+}
+.title{
+  width: 100%;
+  position: absolute;
+  top: -17%;
+  left: 0;
+  height: 15%;
+  margin: 0;
+  border: none;
+  color: rebeccapurple;
+  background-color: azure;
+}
+.title::placeholder{
+  color: navy;
+  font-style: italic;
+  font-size: 1.7vmin;
+}
+input[type = file]{
+  cursor: pointer;
+  position: relative;
+  width: 100%;
+  opacity: 0%;
+}
+input[type = checkbox]{
+  display: none;
+}
+input[type = checkbox]:checked ~ label > img{
+  transform: scale(5);
+  cursor: zoom-out;
+  z-index: 10;
+  position: relative;
+}
+@media screen and (max-width: 1200px) {
+  .slider{
+    top: 15%;
+  }
+  #add-project{
+    left: 9%;
+  }
+  .box{
+    height: 30vmin;
+    left: 9%;
+  }
+  #delete{
+    right: 4%;
+  }
+  #prev{
+    left: 25%;
+  }
+  #next{
+    right: 7%;
+  }
+}
+@media screen and (max-width: 880px) {
+  #add-project{
+    position: absolute;
+    left: 0;
+  }
+  #delete{
+    position: absolute;
+    right: 0;
+  }
+  #prev{
+    left: 20%;
+    width: 7vw;
+    height: 9vh;
+  }
+  #next{
+    right: 2%;
+    width: 7vw;
+    height: 9vh;
+  }
+}
+@media screen and (max-width: 720px) {
+  .slider{
+    justify-content: center;
+    left: auto;
+    margin: auto;
+    height: 90vmin;
+    width: 50vmin;
+    top: 4%;
+  }
+  .slide{
+    height: 90vmin;
+    width: 50vmin;
+    padding-top: 2vmin;
+    background-image: url(photos/empty1.png);
+    grid-template-rows: 16vmin 16vmin 16vmin 15vmin 15vmin;
+    gap: 0.5vmin;
+    grid-template-columns: 16vmin 16vmin;
+    margin: auto;
+    padding-left: 9vmin;
+  }
+  #addMore{
+    top: -5%;
+  }
+  .slide div:nth-child(1) {
+    grid-column: 1; 
+    grid-row: 1; 
+  }
+  
+  .slide div:nth-child(2) {
+    grid-column: 1; 
+    grid-row: 2; 
+  }
+  
+  .slide div:nth-child(3) {
+    grid-column: 2; 
+    grid-row: 2;
+  }
+  
+  .slide div:nth-child(4) {
+    grid-column: 1; 
+    grid-row: 3; 
+  }
+  
+  .slide div:nth-child(5) {
+    grid-column: 2; 
+    grid-row: 3;
+  }
+  
+  .slide div:nth-child(6) {
+    grid-column: 1; 
+    grid-row: 4; 
+  }
+  
+  .slide div:nth-child(7) {
+    grid-column: 2; 
+    grid-row: 4;
+  }
+  
+  .slide div:nth-child(8) {
+    grid-column: 1; 
+    grid-row: 5; 
+  }
+  
+  .slide div:nth-child(9) {
+    grid-column: 2;
+    grid-row: 5; 
+  }
+  .control{
+    top: 45%;
+  }
+  #prev{
+    left: 0;
+    width: 6vw;
+  }
+  #next{
+    right: 0;
+    width: 6vw;
+  }
+  #add-project{
+    height: 20vmin;
+    width: 26vmin;
+    top: 76vh;
+  }
+  #delete{
+    height: 25vmin;
+    top: 72vh;
+  }
+  #addMore{
+    top: 9%;
+    right: 12%;
+    height: 11vmin;
+    width: 19vmin;
+    padding-top: 2vmin;
+  }
+}
+@media screen and (max-width: 470px){
+  #myprojects{
+    top: 2%;
+  }
+  .slider{
+    top: 0%;
+    width: 90vmin;
+    height: 130vmin;
+  }
+  .slide{
+    width: 90vmin;
+    height: 140vmin;
+    padding-top: 3.5vmin;
+    grid-template-rows: 24vmin 24vmin 24vmin 24vmin 24vmin;
+    gap: 1vmin;
+    grid-template-columns: 25vmin 25vmin;
+    padding-left: 20vmin;
+  }
+  #add-project, #delete{
+    height: 18vh;
+    width: auto;
+    top: 78%;
+  }
+  #addMore{
+    top: 12%;
+    right: 20%;
+    height: 14vmin;
+    width: 26vmin;
+  }
+}
+@media screen and (max-height: 400px){
+  .slider{
+    top: 0;
+  }
+  .title{
+    top: -27%;
+  }
+}

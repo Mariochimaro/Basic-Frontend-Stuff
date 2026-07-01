@@ -1,0 +1,9 @@
+.container table{
+    height: 800px;
+    width: 800px;
+    border: solid black;
+}
+
+td{
+    border: solid black;
+}

@@ -1,0 +1,24 @@
+.container{
+    background-color: lightgray;
+    height: 400px;
+    width: 400px;
+    align-content: center;
+    margin: auto;
+    text-align: center;
+}
+input, button{
+    margin: 8px;
+    padding: 10px;
+    width: 200px;
+    border-radius: 6px;
+    border:solid 1px darkgray;
+}
+button{
+    background-color:crimson;
+    color: white;
+    width: 220px;
+}
+a{
+    position: relative;
+    top: 15px;
+}

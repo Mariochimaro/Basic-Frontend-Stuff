@@ -1,0 +1,26 @@
+.ibp{
+    display: inline-block;
+    margin: 20px;
+    background-color: grey;
+    color: white;
+}
+.ip{
+    display: inline;
+    background-color: darkgray;
+    position: relative;
+    top: 3px;
+}   
+div{
+    border: solid 2px red;
+    padding: 20px;
+    margin: 10px;
+}
+body{
+    border: solid 2px red;
+}
+.one{
+    margin-bottom: 0;
+}
+.two{
+    margin-top: 22px;
+}

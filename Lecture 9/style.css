@@ -1,0 +1,28 @@
+main{
+    border: solid 2px green;
+    margin: 10px auto;
+    width: 900px;
+    min-height: 400px;
+    background-color: aliceblue;
+}
+
+main button, input{
+    padding: 5px;
+    margin: 10px;
+    font-size: 2em;
+    cursor: pointer;
+}
+
+main input {
+    width: 80px;
+    cursor:auto;
+}
+
+#result{
+    min-height: 50px;
+    margin: 20px;
+    background-color: aquamarine;
+    border: solid 2px gray;
+    font-size: 3em;
+    text-align: center;
+}

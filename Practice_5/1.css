@@ -1,0 +1,73 @@
+header, main{
+    width: 90%;
+    margin: 8px;
+}
+header{
+    height: 100px;
+    background-color: aqua;
+}
+main{
+    min-height: 350px;
+    display: flex;
+}
+nav{
+    margin: 8px;
+    background-color: coral;
+    width: 25%;
+}
+nav ul{
+    margin: 10px;
+    padding: 0;
+}
+nav ul li{
+    background-color: azure;
+    height: 15px;
+    list-style-type: none;
+    width: 100%;
+    margin-bottom: 10px;
+}
+aside{
+    margin: 8px;
+    min-height: 600px;
+    background-color: lightgreen;
+    width: 15%;
+    margin-right: 0;
+}
+.content{
+    width: 60%;
+    min-height: 600px;
+    display: flex;
+    flex-wrap: wrap;
+}
+.content div{
+    background-color: silver;
+    width: 5000px;
+    height: 100px;
+    margin: 5px;
+}
+
+@media screen and (max-width: 600px) {
+    main{
+        flex-wrap: wrap;
+        width: 100%;
+    }
+    main nav{
+        min-height: 50px;
+        width: 100%;
+    }
+    aside{
+        min-height: 100px;
+        width: 100%;
+    }
+    header{
+        min-height: 100px;
+        width: 100%;
+    }
+    main .content{
+        width: 100%;
+    }
+    nav ul{
+        display: flex;
+        gap: 1rem;
+    }
+}

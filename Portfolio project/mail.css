@@ -1,0 +1,186 @@
+#mailme{
+  background-image: url(https://png.pngtree.com/thumb_back/fw800/background/20230829/pngtree-a-front-lawn-with-a-mansion-image_13139532.jpg);
+  background-size: cover;
+  background-position: center;
+  position: relative; /*containersac unda hqondes*/
+  overflow: hidden;
+  display: flex;
+}
+h3{
+  color:  #e2dda7;
+  margin-top: 50px;
+  margin-bottom: 0;
+  background-color: rgb(3, 58, 34);
+}
+#contact{
+  padding: 2rem;
+  color: #333;
+  max-width: 620px;
+}
+.mail{
+  position: relative;
+  background-image: url(photos/paper2.jpg);
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  height: 70vh;
+  padding: 1vw;
+  padding-left: 4vw;
+  padding-right: 4vw;
+  left: 5%;
+  top: 10vh;
+  overflow: auto;
+  }
+#mailbox{
+  height: 85vh;
+  width: 40vw;
+  position: absolute;
+  right: 0;
+  top: 10%;
+  background-image: url(photos/mail.png);
+  background-size: contain;
+  background-repeat: no-repeat;
+}
+.droppable{
+  transform: scale(0.9);
+}
+
+#contact h2 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+.form-group {
+  flex: 1 1; /*name da email tanabrad ganawildeba*/
+  display: flex;
+  flex-direction: column;
+}
+.wide{
+  flex-basis: 100%;
+}
+p {
+  font-size: 0.9rem;
+  margin-bottom: 0.5rem;
+}
+input, textarea {
+  border: none;
+  border-bottom: 1px solid navy; 
+  background: none;
+  font-size: 1rem;
+  padding: 0.5rem;
+  outline: none;
+  color: navy;
+}
+input:focus, textarea:focus {
+  border-bottom: 1px solid red;
+}
+textarea {
+  resize: none;
+  height: 12rem;
+}
+.dragging{
+  cursor: grab;
+  border: solid red;
+  opacity: 70%;
+}
+.mail:active {
+  cursor: grabbing;
+}
+
+@media screen and (max-width: 1200px) {
+  #contact{
+    max-width: 580px;
+  }
+  .mail{
+    left: 0;
+    height: 65vh;
+  }
+  #mailbox{
+    height: 87vh;
+    margin-top: 60px;
+    z-index: 2;
+  }
+}
+@media screen and (max-width: 880px) {
+  #contact{
+    max-width: 470px;
+    padding: 0;
+  }
+  #mailbox{
+    width: 46vw;
+  }
+  .mail{
+    height: 75vh;
+  }
+}
+@media screen and (max-width: 750px) {
+  #mailme{
+    background-image: url(https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhja3Xm6he1YrnIahOgCPViB8qR9taO9Oc6Sb7iTHlhrT8NHT564XghDQMJ2UFQfA4WoJ2Crv9iMVyg-I-wzjHlGNPb87cXlh93B_6I0bWY-Fd9cKamXBoja0412Vv7N4fD-_r13rke1r0h/d/wallpaper-4k-brick-wall.jpg);
+    background-size: contain;
+    display: block;
+  }
+  #contact{
+    margin: auto;
+    min-width: 90vw;
+    height: 50vh;
+  }
+  h3{
+    color: azure;
+  }
+  .mail{
+    max-height: 50vh;
+    top: 43vh;
+  }
+  input, textarea{
+    padding: 0;
+  }
+  textarea{
+    max-height: 8rem;
+  }
+  #mailbox{
+    background-image: url(photos/wall-mailbox.png);
+    background-size: cover;
+    height: 43vh;
+    width: 56vw;
+    left: 0;
+    background-position: center;
+    top: 9vh;
+    margin: auto;
+  }
+
+}
+@media screen and (max-width:530px){
+  #mailbox{
+    height: 50%;
+    top: 3vh;
+    max-width: 70vw;
+  }
+  .mail{
+    top: 85%;
+  }
+}
+@media screen and (max-height:500px){
+  h3{
+    padding: 0;
+    margin-top: 10px;
+  }
+  #mailbox{
+    margin-top: 0;
+    left: 65%;
+  }
+  #contact{
+    padding: 0;
+  }
+  .mail{
+    min-height: 50%;
+  }
+}
+@media screen and (max-height:500px) and (max-width:750px){
+  #mailbox{
+    margin-top: 0;
+    left: 0;
+  }
+}  

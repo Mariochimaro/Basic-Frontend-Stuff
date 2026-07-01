@@ -1,0 +1,27 @@
+div{
+    height: 200px;
+    width: 200px;
+    margin: 50px;
+}
+.div-1{
+    background-color: red;
+    position: relative;
+}
+.div-2{
+    background-color: green;
+    position: relative;
+    bottom: 150px;
+    left: 100px;
+}
+.div-3{
+    background-color: blue;
+    position: relative;
+    bottom: 300px;
+    left: 200px;
+}
+.div-4{
+    background-color: yellow;
+    position: relative;
+    bottom: 450px;
+    left: 300px;
+}

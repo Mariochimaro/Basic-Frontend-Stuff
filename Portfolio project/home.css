@@ -1,0 +1,115 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: rgb(78, 71, 71);
+}
+* {
+  box-sizing: border-box; /*padding, border itvleba zomashi*/
+}
+section{
+  height: 100vh;
+}
+.logo img{
+  padding-top: 0.2rem;
+  height: 50px;
+  border-radius: 8px;
+}
+.logo img:hover{
+  transform: scale(0.95);
+}
+#home{
+  background-image:url(https://images2.alphacoders.com/647/647565.jpg);  
+  background-size: cover;
+  background-position: center top;
+}
+header {
+  background-color: #efedd8;
+  display: flex;
+  justify-content: space-between; /*flextan*/
+  position: fixed;
+  width: 100%;
+  z-index: 3;
+}
+.welcome{
+  width: 35vw;
+  color:rgb(3, 58, 34);
+  font-family: consolas;
+  font-size: 8vmax;
+  padding-top: 6vh;
+  margin-top: 8px;
+  margin-left: 20px;
+  font-weight: bold;
+  display: inline-block;
+}
+.about{
+  position: absolute;
+  top: 6%;
+  left: 45%;
+  text-align: right;
+  font-family: consolas;
+  color:rgb(3, 58, 34);
+  font-size: large;
+}
+nav ul {
+  list-style: none;
+  display: flex;
+}
+nav ul li {
+  margin-left: 12px;
+  margin-right: 8px;
+}
+nav button {
+  color:  rgb(78, 71, 71);;
+  font-size: large;
+  border: none;
+  background-color: transparent;
+}
+nav button:hover{
+  color: rgb(3, 58, 34);
+  transform: scale(1.08);
+}
+hr{
+  height: 22px;
+  margin: 0;
+}
+footer{
+  text-align: center;
+  background-color:#0e0e0e;
+  color: azure;
+  height: 70px;
+  padding: 10px;
+}
+@media screen and (max-width: 1200px){
+  .welcome{
+    margin-left: 10px;
+  }
+  .about{
+    left: 40%;
+  }
+}
+@media screen and (max-width: 880px){
+  .about{
+    width: 40vw;
+    text-align: left;
+    position: static;
+    margin: 14px;
+    margin-top: 0;
+  }
+}
+@media screen and (max-width: 720px) {
+  .welcome{
+    width: 43vw;
+    font-size: 7vmax;
+  }
+  nav ul li{
+    margin-left: 0.4rem;
+    margin-right: 0.4rem;
+  }
+  nav button{
+    padding: 0;
+    font-size: 1rem;
+  }
+  .logo img{
+    height: 45px;
+  }
+}

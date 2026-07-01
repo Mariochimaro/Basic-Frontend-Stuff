@@ -1,0 +1,45 @@
+.container{
+    height: 480px;
+    width: 700px;
+    border: solid 1px green;
+    background-color:rgb(237, 255, 244);
+    margin: auto;
+}
+h4{
+    font-weight: bold;
+    color: black;
+}
+p{
+    color: green;
+    display: inline;
+}
+.button{
+    border-top: solid 1px green;
+    width: 650px;
+    text-align: center;
+    margin: auto;
+}
+button{
+    padding: 8px;
+    border-radius: 3px;
+    border: none;
+    margin: 15px;
+    background-color: lightgreen;
+    color: white;
+}
+.input, .check{
+    display: inline-block;
+    margin: 15px;
+}
+.input input, textarea{
+    margin: 10px;
+    position: relative;
+    bottom: 50px;
+    padding: 8px;
+    width: 300px;
+    border-radius: 3px;
+    border: solid 1px green;
+}
+textarea{
+    height: 130px;
+}

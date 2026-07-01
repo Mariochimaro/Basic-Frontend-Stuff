@@ -1,0 +1,10 @@
+.input{
+    text-align: right;
+    display: inline-block;
+    margin-left: 8px;
+}
+
+p, input{
+    right: 100px;
+    display: inline;
+}

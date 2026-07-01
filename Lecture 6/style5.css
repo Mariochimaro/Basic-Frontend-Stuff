@@ -1,0 +1,14 @@
+.container{
+    height: 750px;
+    width: 750px;
+    border-top: solid;
+    border-bottom: solid;
+    position: absolute;
+    align-content: center;
+}
+.blue{
+    background-color: blue;
+    height: 500px;
+    width: 500px;
+    margin: auto;
+}

@@ -1,0 +1,25 @@
+body{
+    background-color: darkgrey;
+}
+
+p{
+    display: inline;
+    margin: 5px;
+    font-weight: bold;
+}
+
+.buttons{
+    display: inline;
+    margin: 7px;
+}
+
+button{
+    width: 60px;
+    height: 25px;
+}
+
+input{
+    height: 25px;
+    background-color: white;
+    border: darkgray;
+}

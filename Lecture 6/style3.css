@@ -1,0 +1,25 @@
+.g2 .box3{
+    left: 500px;
+}
+.g3 .box3{
+    position: static;
+}
+.g4{
+    display: block;
+}
+.g4 .box{
+    position: static;
+}
+span{
+    position: absolute;  
+}
+.box{   
+    height: 100px;
+    width: 150px;
+    background-color: palegoldenrod;
+    position: relative;
+    margin: 20px;
+}
+.g1 .box, .g2 .box, .g3 .box{
+    display: inline-block;
+}

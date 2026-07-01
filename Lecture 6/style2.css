@@ -1,0 +1,70 @@
+.container{
+    background-color: silver;
+    border: solid 2px black;
+    height: 500px;
+    width: 1000px;
+    position: absolute;
+}
+.n1, .n2, .n3, .n4, img{
+    height: 200px;
+    width: 200px;
+    position: absolute;
+}
+.n11 img, .n12 img, .n21 img, .n22 img, .n31 img, .n32 img, .n41 img, .n42 img{
+    height: 150px;
+    width: 150px;
+}
+.n1{
+    bottom: 1;
+    left: 0;
+}
+.n2{
+    bottom: 1;
+    right: 0;
+}
+.n3{
+    bottom: 0;
+    right: 0;
+}
+.n4{
+    bottom: 0;
+    left: 0;
+}
+.n11, .n12, .n21, .n22, .n31, .n32, .n41, .n42{
+    position: relative;
+}
+.n11{
+    top: 30px;
+    left: 230px;
+}
+.n42{
+    top: 30px;
+    left:570px;
+}
+.n21{
+    top: 70px;
+    left: 260px;
+}
+.n32{
+    top: 70px;
+    left: 540px;
+    z-index: 1;
+}
+.n31{
+    top: 100px;
+    left: 290px;
+}
+.n22{
+    top: 100px;
+    left: 510px;
+    z-index: 2;
+}
+.n41{
+    top: 130px;
+    left: 320px;
+}
+.n12{
+    top: 130px;
+    left: 480px;
+    z-index: 3;
+}

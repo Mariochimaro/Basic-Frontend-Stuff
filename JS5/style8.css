@@ -1,0 +1,32 @@
+.task {
+    display: flex;
+    text-align: center;
+    margin: auto;
+    width: fit-content;
+    padding: 30px;
+}
+
+.bin {
+    margin: 20px;
+    height: 180px;
+    margin-right: 5px;
+}
+
+.boxes {
+    display: flex;
+    flex-direction: column; /* Stack boxes vertically */
+    justify-content: center; /* Center boxes vertically within the container */
+    align-items: center; /* Center boxes horizontally */
+}    
+
+.box {
+    width: 100px;
+    padding: 10px;
+    text-align: center;
+    border: 1px solid gray;
+    background-color: lightgray;
+    cursor: grab;
+    margin-bottom: 5px;
+    border-style: dashed;
+    border-width: 2px;
+}
